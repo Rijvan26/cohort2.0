@@ -16,12 +16,12 @@ body {
 }
 
 #inav {
-    height: 60px;
+    height: 80px;
     background-color: rgb(22, 22, 22);
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 50px;
+    gap: 80px;
     font-family: iph;
 
 }
@@ -38,7 +38,7 @@ body {
 }
 
 #inav2 {
-    height: 70px;
+    height: 90px;
     width: 100%;
     background-color: rgb(34, 34, 34);
     color: white;

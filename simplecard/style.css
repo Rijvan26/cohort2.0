@@ -50,8 +50,7 @@ body {
     border: none;
     background-color: rgb(12, 12, 12);
     font-size: 1.3rem;
-    color: white;
-    font-weight: 600;
+      font-weight: 600;
     border-radius: 15px;
     box-shadow: 5px 10px 25px rgba(0,0,0,0.6);
     transition: all 0.4s ease;
@@ -65,12 +64,12 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 70px;
-    padding: 30px 90px;
+    padding: 90px 0 90px 150px;
 }
 
 #card {
-    height: 300px;
-    width: 250px;
+    height: 430px;
+    width: 380px;
     background: #BBCE8A;
     border-radius: 20px;
     display: flex;
@@ -85,8 +84,8 @@ body {
 }
 
 #card img {
-    height: 100px;
-    width: 100px;
+    height: 150px;
+    width: 150px;
     object-fit: cover;
     border-radius: 40%;
     border: 1px solid rgb(99, 96, 96);

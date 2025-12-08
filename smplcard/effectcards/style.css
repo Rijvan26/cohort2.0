@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.nav {
+  padding: 18px 40px;
+  background: #ffffff;
+  box-shadow: 0 3px 18px rgba(0,0,0,0.08);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  color: #555;
+  max-width: 500px;
+  margin: auto;
+}
+
+main {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(135deg, lightblue , rgb(172, 131, 131));
+    padding: 80px 0px 20px 50px;
+    padding-left: 150px;
+    flex-wrap: wrap;
+    display: flex;
+    column-gap: 30px;
+}
+
+#card {
+    height: 350px;
+    border-radius: 10px;
+    width: 330px;
+    position: relative;
+    border: 2px solid rgb(230, 220, 220);
+    overflow: hidden;
+    box-shadow: 0px  10px 20px rgb(0,0,0,0.4);
+    transition: all 0.5s ease-in;
+}
+
+#card:hover {
+    transform: translateY(-8px);
+    /* transform: rotatey(5deg); */
+}
+
+#card img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+#desc {
+    height: 40%;
+    width: 100%;
+    color: white;
+    background: linear-gradient(transparent, rgb(15, 14, 14));
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    transition: all 0.5s ease;
+    position: absolute;
+    bottom: -40%;
+}
+
+#card:hover #desc {
+    bottom: 0;
+}
+

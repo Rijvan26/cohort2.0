@@ -1,0 +1,105 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body {
+  height: 100vh;
+  width: 100%;
+}
+
+body {
+  /* height: 100%;
+  width: 100%; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+
+@property --rotate {
+  syntax: "<angle>" ;
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes borderani {
+  form {
+    --rotate: 0deg;
+  }
+
+  to {
+    --rotate: 360deg;
+  }
+}
+
+.box {
+  max-width: 400px;
+  padding-inline: 10px;
+  padding-bottom: 10px;
+  color: whitesmoke;
+  display: flex;
+  border-radius: 15px;
+  flex-direction: column;
+  /* gap: 10px; */
+  /* text-align: center; */
+  font-family: monospace;
+  animation: borderani 5s linear;
+  animation-iteration-count: infinite;
+  animation-play-state: paused;
+  /* box-shadow: 0 0 50px rgba(28, 28, 163, 0.938); */
+
+  background:
+    linear-gradient( black) padding-box,
+    conic-gradient(from var(--rotate), black, #055dd1,rgb(219, 13, 13),black) border-box;
+
+  border: 0px solid rgba(255,255,255,0);
+  transition: all 0.3s ease;
+  color: rgb(10, 25, 238);
+  text-shadow: 0 0 0 #055dd1;
+  opacity: 0.5;
+  position: relative;
+  z-index: 1;
+}
+
+ h1 {
+  position: absolute;
+  /* transform: rotate(-90deg); */
+  bottom: 75%;
+  z-index: 0;
+  /* left: -22%; */
+  font-size: 35px;
+   
+}
+
+ h2 {
+  position: absolute;
+  /* transform: rotate(-90deg); */
+  bottom: 65%;
+  z-index: 0;
+  color: hsl(0, 94%, 51%);
+  /* left: -22%; */
+  font-size: 35px;
+   
+}
+
+.box:hover {
+  animation-play-state: running;
+  text-shadow: 0 0 20px #ff1008;
+  border-width: 5px;
+  box-shadow: 0 0 50px #055dd1;
+  opacity: 1;
+}
+
+.box img {
+  width: 100%;
+  object-fit: cover;
+  z-index: 2;
+}
+
+ img:hover {
+  shape-image-threshold: inherit;
+  text-shadow: 0 0 50px #055dd1;
+
+}

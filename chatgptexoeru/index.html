@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Card Showcase</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="cards.css">
+  <link rel="stylesheet" href="components/card3d.css">
+</head>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f7f7f7;
+  color: #222;
+}
+
+.nav {
+  padding: 18px 40px;
+  background: #ffffff;
+  box-shadow: 0 3px 18px rgba(0,0,0,0.08);
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h2 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.05rem;
+  color: #555;
+  max-width: 500px;
+  margin: auto;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 28px;
+  padding: 40px 40px 70px;
+}
+
+.card-3d {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  padding-bottom: 18px;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(.19, 1, .22, 1),
+              box-shadow 0.4s ease;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.10);
+  cursor: pointer;
+  perspective: 900px;
+}
+
+.card-3d:hover {
+  transform: translateY(-12px) rotateX(8deg) rotateY(-6deg) scale(1.03);
+  box-shadow: 0 22px 45px rgba(0,0,0,0.18);
+}
+
+.card-3d-img img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transform: translateZ(25px);
+  transition: transform 0.5s cubic-bezier(.19, 1, .22, 1);
+}
+
+.card-3d:hover .card-3d-img img {
+  transform: translateZ(45px) scale(1.05);
+}
+
+.card-3d-content {
+  padding: 15px 20px;
+  transform: translateZ(15px);
+}
+
+.card-3d-content h3 {
+  font-size: 1.28rem;
+  font-weight: 700;
+}
+
+.card-3d-content p {
+  margin: 10px 0 16px;
+  font-size: 0.93rem;
+  color: #555;
+  line-height: 1.45;
+}
+
+.card-3d-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ff7043;
+  border: none;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 0.95rem;
+  transition: transform 0.3s ease, background 0.3s ease;
+  transform: translateZ(20px);
+}
+
+.card-3d-btn:hover {
+  background: #ff5722;
+  transform: scale(1.06) translateZ(35px);
+}
+
+</style>
+<body>
+
+  <header class="nav">
+    <h1 class="logo">CarVault</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Explore Rare Classics</h2>
+    <p>Discover beautifully preserved vintage models from around the world.</p>
+  </section>
+
+  <section class="cards-grid">
+    <!-- CARD REPEATED -->
+    <div class="card-3d">
+      <div class="card-3d-img">
+        <img src="https://images.unsplash.com/photo-1614425640886-5fe51c397c98?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bW9kZWxzJTIwcGhvdG98ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="">
+      </div>
+      <div class="card-3d-content">
+        <h3>Vintage Classic</h3>
+        <p>Timeless design from the 90s with a sleek, iconic silhouette.</p>
+        <button class="card-3d-btn">Explore</button>
+      </div>
+    </div>
+
+    <!-- duplicate for more cards -->
+      <div class="card-3d">
+      <div class="card-3d-img">
+        <img src="https://images.unsplash.com/photo-1614425640886-5fe51c397c98?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bW9kZWxzJTIwcGhvdG98ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="">
+      </div>
+      <div class="card-3d-content">
+        <h3>Vintage Classic</h3>
+        <p>Timeless design from the 90s with a sleek, iconic silhouette.</p>
+        <button class="card-3d-btn">Explore</button>
+      </div>
+    </div>
+
+     <div class="card-3d">
+      <div class="card-3d-img">
+        <img src="https://images.unsplash.com/photo-1614425640886-5fe51c397c98?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bW9kZWxzJTIwcGhvdG98ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="">
+      </div>
+      <div class="card-3d-content">
+        <h3>Vintage Classic</h3>
+        <p>Timeless design from the 90s with a sleek, iconic silhouette.</p>
+        <button class="card-3d-btn">Explore</button>
+      </div>
+    </div>
+
+     <div class="card-3d">
+      <div class="card-3d-img">
+        <img src="https://images.unsplash.com/photo-1614425640886-5fe51c397c98?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8bW9kZWxzJTIwcGhvdG98ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" alt="">
+      </div>
+      <div class="card-3d-content">
+        <h3>Vintage Classic</h3>
+        <p>Timeless design from the 90s with a sleek, iconic silhouette.</p>
+        <button class="card-3d-btn">Explore</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
+
+</body>
+</html>
