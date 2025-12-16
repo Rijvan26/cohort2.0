@@ -1,0 +1,155 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body {
+ height: 100%;
+ width: 100%;
+  background-color: black;
+}
+
+main {
+ height: 100%;
+  width: 100%;
+  background: linear-gradient(to right bottom, rgba(26, 25, 25, 0.932),rgb(31, 30, 30),black);
+  padding: 20px;
+  /* overflow: hidden; */
+}
+
+section {
+  height:100%;
+  width: 350px;
+  background-color: rgb(10, 10, 10);
+  border-radius: 10px;
+  margin: auto;
+  position: relative;
+}
+.all-reels {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: auto;
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+.all-reels::-webkit-scrollbar {
+  display: none;
+}
+.reel {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 20px;
+scroll-snap-align:start ;
+scroll-snap-stop:always ;
+
+}
+
+.reel video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.bottom {
+  width: 100%;
+  padding: 30px 20px;
+  background: linear-gradient(rgba(0, 0, 0, 0)rgba(0, 0, 0, 0.904));
+  position: absolute;
+  bottom: 0; 
+  color: white; 
+  margin-bottom: 20px;
+}
+
+.bottom .user {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.bottom h4 {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.desc {
+  padding-top: 20px;
+}
+.bottom p {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+.bottom button {
+  background: transparent;
+  color: rgb(255, 255, 255);
+  border: 1px solid white;
+  padding: 2px 4px;
+  border-radius: 5px;
+}
+.bottom img {
+  object-fit: cover;
+  height: 30px; 
+  width: 30px; 
+  border-radius: 50%;
+}
+
+.right {
+  position: absolute;
+  right: 5px;
+  width: 40px;
+  /* padding: 30px; */
+  text-align: center;
+  bottom: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#remixi {
+  transform: rotate(45deg);
+}
+
+#sharei i{
+  transform: rotate(-90deg);
+}
+
+.right i {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.right h6 {
+  font-size: 15px;
+  font-weight: 500;
+  text-align: center;
+
+}
+
+
+
+.right>div {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 50px;
+  cursor: pointer;
+  justify-content: center;
+}
+
+.right>div h4 {
+  pointer-events: none;
+}
+
+.right>div h6 {
+  pointer-events: none;
+}
+
+.ri-heart-3-fill {
+  color: red;
+}

@@ -1,0 +1,64 @@
+@font-face {
+  font-family:hrr ;
+  src: url(Nightcore\ Demo.ttf);
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+
+html,body {
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+}
+
+#main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  background-image: url(https://i.pinimg.com/736x/60/ca/61/60ca61e05054befb4a389a618206d3c9.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  align-items: center;
+}
+
+h2 {
+  font-size: 250px;
+  color: rgb(168, 163, 82);
+  font-family: hrr;
+  margin-top: 200px;
+  font-weight: 400;
+  text-shadow: 0 0 0 0.5;
+  letter-spacing: 8px;
+}
+
+.box {
+  height: 150px;
+  width: 150px;
+  position: absolute;
+  background: linear-gradient(13deg, rgb(219, 219, 63), rgb(199, 187, 187));
+  color: rgb(207, 15, 15);
+  background-color: rgb(29, 27, 27);
+  background-image: url(https://i.pinimg.com/1200x/68/8a/58/688a58ab273a209796c3c874bea14deb.jpg);
+  background-position: center;
+  background-size: cover;
+  /* box-shadow: 1px  1px 45px rgb(206, 206, 94); */
+  mix-blend-mode: difference;
+  border-radius: 50%;
+  transition: all 0.3s linear;
+}
+
+
+
+@media (max-width: 500px) {
+ 
+  h2 {
+    font-size: 60px;
+    margin-top: -40x;
+    /* margin-right:200px; */
+  }
+}

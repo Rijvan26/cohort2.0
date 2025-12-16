@@ -1,0 +1,37 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} 
+
+html,body {
+  height: 100vh;
+  width: 100%;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+.elem {
+  height: 120px;
+  width: 100%;
+  /* background-color: red; */
+  border-bottom: 2px solid white;
+  color: white;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.elem img {
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  mix-blend-mode: difference;
+  border-radius: 50%;
+  transition: all 0.3s linear;
+
+}
