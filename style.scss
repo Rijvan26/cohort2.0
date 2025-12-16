@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  background-color: #444;
+}
+
+main {
+ height: 100vh;
+  width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+flex-direction: column;
+background: linear-gradient(135deg, blue,red);
+gap: 30px;
+
+.box1 {
+  height: 250px;
+  width: 250px;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSMcj22WQZ7cZOVbnei-esLosf2K0kI2JJ2yXBAIr9VFsYyjgtsNjkItpm3KVwzlhWJSE&usqp=CAU);
+  background-position: center;
+  background-size: cover;
+  background-color: red;
+  border-radius: 10px;
+
+}
+  .box2 {
+    background-color: #1505fc7e;
+    height: 400px;
+    width: 350px;
+     display: flex;
+      justify-content: flex-start;
+      flex-direction: column;
+      align-items: center;
+      gap: 40px;
+      padding-top: 10px;
+      border-radius: 10px;
+
+      .fname {
+        font-size: 1.3rem;
+        color: white;
+      }
+
+    h1 {
+      font-size: 70px;
+     color: white;
+    }
+  }
+
+  button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: rgb(253, 31, 87);
+    color: white;
+    border: none;
+    font-size: 1.2rem;
+  }
+
+  button:active {
+    transform: scale(0.95);
+  }
+
+  audio {
+      display: block;
+      margin-top: 20px;
+    }
+
+    .cptn {
+      color: white;
+      font-size: 25px;
+    }
+
+    .fname {
+      color: white;
+      font-size: 25px;
+    }
+
+    .trop {
+      color: white;
+      font-size: 25px;
+    }
+}
+
+@media (max-width: 500px) {
+  main {
+    
+  }
+}

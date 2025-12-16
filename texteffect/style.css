@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body {
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+body {
+  background-image: url(https://i.pinimg.com/736x/4d/f5/2e/4df52e144d63ec6088f807233872d58a.jpg);
+  background-size: cover;
+  background-position: center;
+}
+:root {
+  --x: 400px;
+  --y: 400px;
+}
+
+
+.box{
+  height: 100%;
+  width: 100%;
+  background: radial-gradient(
+    circle 150px at var(--x) var(--y),
+    rgba(255, 255, 255, 0),
+    rgba(0, 0, 0, 0.952)
+  );
+}
+

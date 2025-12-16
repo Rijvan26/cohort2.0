@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gradient Blobs</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #0f0f0f;
+  overflow: hidden;
+  height: 100vh;
+}
+
+canvas {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+}
+
+  </style>
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <script src="script.js"></script>
+</body>
+<script>
+  const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+
+canvas.width = innerWidth;
+canvas.height = innerHeight;
+
+addEventListener("resize", () => {
+  canvas.width = innerWidth;
+  canvas.height = innerHeight;
+});
+
+function rnd(min, max) {
+  return Math.random() * (max - min) + min;
+}
+
+class Blob {
+  constructor() {
+    this.reset();
+  }
+
+  reset() {
+    this.x = rnd(0, canvas.width);
+    this.y = rnd(0, canvas.height);
+
+    this.size = rnd(120, 260);
+
+    const color1 = `hsl(${rnd(0, 360)}, 80%, 60%)`;
+    const color2 = `hsl(${rnd(0, 360)}, 80%, 60%)`;
+
+    this.gradient = this.makeGradient(color1, color2);
+
+    this.vx = rnd(-0.3, 0.3);
+    this.vy = rnd(-0.3, 0.3);
+
+    this.wobble = rnd(0.8, 1.8);
+    this.phase = rnd(0, Math.PI * 2);
+  }
+
+  makeGradient(c1, c2) {
+    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, this.size);
+    g.addColorStop(0, c1);
+    g.addColorStop(1, c2);
+    return g;
+  }
+
+  update() {
+    this.x += this.vx;
+    this.y += this.vy;
+
+    this.phase += 0.01 * this.wobble;
+  }
+
+  draw() {
+    ctx.save();
+    ctx.translate(this.x, this.y);
+
+    const scale = 1 + Math.sin(this.phase) * 0.1;
+
+    ctx.scale(scale, scale);
+    ctx.fillStyle = this.gradient;
+
+    ctx.beginPath();
+    ctx.arc(0, 0, this.size, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.restore();
+
+    // Keep inside boundaries
+    if (this.x < -300 || this.x > canvas.width + 300) this.vx *= -1;
+    if (this.y < -300 || this.y > canvas.height + 300) this.vy *= -1;
+  }
+}
+
+const blobs = [];
+const NUM = 8; // Big blobs → fewer = cleaner look
+
+for (let i = 0; i < NUM; i++) blobs.push(new Blob());
+
+function animate() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  blobs.forEach(b => {
+    b.update();
+    b.draw();
+  });
+
+  requestAnimationFrame(animate);
+}
+
+animate();
+
+</script>
+</html>
